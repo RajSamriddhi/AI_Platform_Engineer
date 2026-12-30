@@ -1,0 +1,13 @@
+services:
+  rag-api:
+    build: .
+    container_name: highwatch-drive-rag
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./credentials.json:/app/credentials.json:ro
+      - ./token.json:/app/token.json
+    restart: unless-stopped
