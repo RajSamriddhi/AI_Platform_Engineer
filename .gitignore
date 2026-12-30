@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+credentials.json
+token.json
+service_account.json
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+data/
+.DS_Store
